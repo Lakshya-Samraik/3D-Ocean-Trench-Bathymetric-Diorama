@@ -2,7 +2,7 @@
 
 A 3D cartographic cross-section ("block diorama") created in **ArcGIS Pro**, visualizing deep-sea bathymetry and major pelagic ocean depth zones from the upper twilight waters down to the hadal trenches.
 
-📄 **[View Full High-Resolution Map (PDF)](./Exports/3D-Diorama-of-Ocean.pdf)**
+📄 **[View Full High-Resolution Map (PDF)](./Exports/3D-diorama-of-ocean.pdf)**
 
 ---
 
