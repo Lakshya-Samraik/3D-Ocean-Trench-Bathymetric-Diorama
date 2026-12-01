@@ -31,7 +31,7 @@ This visualization illustrates the vertical transition across three major deep-o
 This 3D block diagram was constructed using the following workflow in **ArcGIS Pro**:
 
 1. **Bathymetric Data Preparation**
-   * Sourced global bathymetric elevation data (e.g., *GEBCO* / *ArcGIS Living Atlas Terrain*).
+   * Sourced global bathymetric elevation data (e.g., *GEBCO*).
    * Defined a square area of interest (AOI) over a submarine trench and extracted the DEM using **Clip Raster**.
 2. **3D Local Scene & Vertical Exaggeration**
    * Converted the 2D map into a **Local 3D Scene** (`View` → `Convert` → `To Local Scene`).
