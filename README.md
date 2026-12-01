@@ -47,8 +47,8 @@ This 3D block diagram was constructed using the following workflow in **ArcGIS P
 
 ## Repository Contents
 
-* `exports/ocean-trench-diorama.pdf` — Final exported map layout in PDF format.
-* `exports/ocean-trench-diorama.png` — Raster preview image rendered in this README.
+* `Exports/3D-diorama-of-Ocean.pdf` — Final exported map layout in PDF format.
+* `Exports/3D-Diorama-of-Ocean.png` — Raster preview image rendered in this README.
 
 ---
 
